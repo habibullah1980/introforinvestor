@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Habib — Scalable Revenue Systems</title>
+  <meta name="description" content="I build scalable revenue systems using animation, sales, and production. From lead generation to delivery — a complete growth engine." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- PARTICLES BACKGROUND -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- STICKY NAV -->
+  <nav id="mainNav">
+    <div class="nav-inner">
+      <div class="nav-logo">H<span class="accent">.</span></div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#expertise">Expertise</a></li>
+        <li><a href="#pipeline">System</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#revenue">Revenue</a></li>
+        <li><a href="#traction">Traction</a></li>
+      </ul>
+      <a href="#cta" class="nav-cta">Work With Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#expertise" class="mobile-link">Expertise</a></li>
+      <li><a href="#pipeline" class="mobile-link">System</a></li>
+      <li><a href="#services" class="mobile-link">Services</a></li>
+      <li><a href="#revenue" class="mobile-link">Revenue</a></li>
+      <li><a href="#traction" class="mobile-link">Traction</a></li>
+      <li><a href="#cta" class="mobile-link">Work With Me</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">
+        <span class="badge-dot"></span> Open to Partnerships & Investors
+      </div>
+      <h1 class="hero-headline reveal-up delay-1">
+        I Build <span class="gradient-text">Scalable Revenue Systems</span><br/>
+        Using Animation + Sales
+      </h1>
+      <p class="hero-sub reveal-up delay-2">
+        From lead generation to production delivery — a complete growth engine
+      </p>
+      <div class="typewriter-wrap reveal-up delay-3">
+        <span class="typewriter-label">Channels: </span>
+        <span id="typewriter" class="typewriter-text"></span>
+        <span class="cursor-blink">|</span>
+      </div>
+      <div class="hero-ctas reveal-up delay-4">
+        <a href="#pipeline" class="btn-primary">View System</a>
+        <a href="#cta" class="btn-secondary">Work With Me</a>
+      </div>
+      <div class="hero-stats reveal-up delay-5">
+        <div class="stat-item">
+          <span class="stat-num" data-target="15">0</span><span class="stat-suffix">K</span>
+          <span class="stat-label">Monthly Revenue</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="6">0</span>
+          <span class="stat-label">Months to Scale</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="100">0</span><span class="stat-suffix">%</span>
+          <span class="stat-label">System-Driven</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll to explore</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left fade-in">
+          <div class="section-tag">About</div>
+          <h2 class="section-title">Not a Freelancer.<br/><span class="gradient-text">A System Builder.</span></h2>
+          <p class="about-desc">
+            I specialize in building client acquisition systems and delivering high-quality 2D/3D animation and web solutions. Every client I take on becomes part of a repeatable, scalable engine — not a one-off project.
+          </p>
+          <div class="dual-expertise">
+            <div class="expertise-card fade-in delay-1">
+              <div class="expertise-icon">⚡</div>
+              <h3>Sales & Lead Generation</h3>
+              <p>Multi-channel acquisition across Upwork, Meta Ads, PPC, and Bark — built for scale.</p>
+            </div>
+            <div class="expertise-card fade-in delay-2">
+              <div class="expertise-icon">🎬</div>
+              <h3>Production & Delivery</h3>
+              <p>2D/3D animation and web development delivered through an organized team pipeline.</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-right fade-in delay-2">
+          <div class="profile-card">
+            <div class="profile-glow"></div>
+            <div class="profile-avatar">H</div>
+            <div class="profile-info">
+              <h3>Business Operator</h3>
+              <p>Animation + Sales Systems</p>
+            </div>
+            <div class="profile-tags">
+              <span class="tag">Upwork</span>
+              <span class="tag">Meta Ads</span>
+              <span class="tag">2D Animation</span>
+              <span class="tag">3D Animation</span>
+              <span class="tag">Web Dev</span>
+              <span class="tag">PPC</span>
+            </div>
+            <div class="profile-metric">
+              <div class="metric-row">
+                <span>Revenue Growth</span>
+                <span class="metric-val">↑ 400%</span>
+              </div>
+              <div class="progress-bar"><div class="progress-fill" style="width:80%"></div></div>
+            </div>
+            <div class="profile-metric">
+              <div class="metric-row">
+                <span>Client Satisfaction</span>
+                <span class="metric-val">98%</span>
+              </div>
+              <div class="progress-bar"><div class="progress-fill" style="width:98%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERTISE TABS -->
+  <section id="expertise" class="section section-dark">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-tag">Expertise</div>
+        <h2 class="section-title">The <span class="gradient-text">Dual Engine</span></h2>
+        <p class="section-sub">Two systems working together — acquisition and production.</p>
+      </div>
+      <div class="tabs-wrap fade-in delay-1">
+        <div class="tab-buttons">
+          <button class="tab-btn active" data-tab="sales">Sales Systems</button>
+          <button class="tab-btn" data-tab="production">Production Systems</button>
+          <button class="tab-btn" data-tab="operations">Business Operations</button>
+        </div>
+        <div class="tab-content active" id="tab-sales">
+          <div class="tab-grid">
+            <div class="tab-card">
+              <div class="tab-card-icon">🎯</div>
+              <h4>Upwork</h4>
+              <p>Primary acquisition channel. Optimized profile, proposal systems, and retainer conversion.</p>
+              <div class="tab-badge">Primary Channel</div>
+            </div>
+            <div class="tab-card">
+              <div class="tab-card-icon">📱</div>
+              <h4>Meta Ads</h4>
+              <p>Paid social campaigns for scaling lead volume. Targeting decision-makers in need of video content.</p>
+              <div class="tab-badge">Scaling</div>
+            </div>
+            <div class="tab-card">
+              <div class="tab-card-icon">🔍</div>
+              <h4>PPC</h4>
+              <p>Google Ads targeting high-intent buyers searching for animation and web solutions.</p>
+              <div class="tab-badge">Targeted</div>
+            </div>
+            <div class="tab-card">
+              <div class="tab-card-icon">🌿</div>
+              <h4>Bark</h4>
+              <p>Additional inbound channel for local and regional clients seeking creative services.</p>
+              <div class="tab-badge">Inbound</div>
+            </div>
+          </div>
+        </div>
+        <div class="tab-content" id="tab-production">
+          <div class="tab-grid">
+            <div class="tab-card">
+              <div class="tab-card-icon">📋</div>
+              <h4>Storyboarding</h4>
+              <p>Visual planning and narrative structure before any production begins. Sets the quality foundation.</p>
+              <div class="tab-badge">Foundation</div>
+            </div>
+            <div class="tab-card">
+              <div class="tab-card-icon">🎨</div>
+              <h4>2D Animation</h4>
+              <p>Character, explainer, and motion graphics — delivered through a managed team pipeline.</p>
+              <div class="tab-badge">Core Service</div>
+            </div>
+            <div class="tab-card">
+              <div class="tab-card-icon">🧊</div>
+              <h4>3D Animation</h4>
+              <p>Product renders, architectural viz, and cinematic animation at production quality.</p>
+              <div class="tab-badge">Premium</div>
+            </div>
+            <div class="tab-card">
+              <div class="tab-card-icon">💻</div>
+              <h4>Web Design & Dev</h4>
+              <p>High-performance, visually stunning websites and web apps built for conversion.</p>
+              <div class="tab-badge">Full Stack</div>
+            </div>
+          </div>
+        </div>
+        <div class="tab-content" id="tab-operations">
+          <div class="tab-grid">
+            <div class="tab-card">
+              <div class="tab-card-icon">👥</div>
+              <h4>Team Management</h4>
+              <p>Remote team structure with specialized roles — animators, designers, developers, and project managers.</p>
+              <div class="tab-badge">Scalable</div>
+            </div>
+            <div class="tab-card">
+              <div class="tab-card-icon">🤝</div>
+              <h4>Client Handling</h4>
+              <p>Onboarding SOPs, communication frameworks, and delivery workflows for premium client experience.</p>
+              <div class="tab-badge">Systems</div>
+            </div>
+            <div class="tab-card">
+              <div class="tab-card-icon">📈</div>
+              <h4>Scaling Workflows</h4>
+              <p>Documented processes and automation tools to handle more volume without quality loss.</p>
+              <div class="tab-badge">Growth</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PIPELINE -->
+  <section id="pipeline" class="section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-tag">System Flow</div>
+        <h2 class="section-title">The <span class="gradient-text">Revenue Pipeline</span></h2>
+        <p class="section-sub">Every step connected. Every client converted into a repeatable revenue cycle.</p>
+      </div>
+      <div class="pipeline-wrap fade-in delay-1">
+        <div class="pipeline-step" data-step="1">
+          <div class="step-icon">🚦</div>
+          <div class="step-label">Traffic</div>
+          <div class="step-desc">Upwork · Meta Ads · PPC · Bark</div>
+        </div>
+        <div class="pipeline-arrow">→</div>
+        <div class="pipeline-step" data-step="2">
+          <div class="step-icon">🎯</div>
+          <div class="step-label">Lead</div>
+          <div class="step-desc">Qualified prospects enter the funnel</div>
+        </div>
+        <div class="pipeline-arrow">→</div>
+        <div class="pipeline-step" data-step="3">
+          <div class="step-icon">💬</div>
+          <div class="step-label">Sales</div>
+          <div class="step-desc">Discovery · Proposal · Close</div>
+        </div>
+        <div class="pipeline-arrow">→</div>
+        <div class="pipeline-step" data-step="4">
+          <div class="step-icon">🎬</div>
+          <div class="step-label">Production</div>
+          <div class="step-desc">Team executes within the system</div>
+        </div>
+        <div class="pipeline-arrow">→</div>
+        <div class="pipeline-step" data-step="5">
+          <div class="step-icon">📦</div>
+          <div class="step-label">Delivery</div>
+          <div class="step-desc">On-time, premium quality output</div>
+        </div>
+        <div class="pipeline-arrow">→</div>
+        <div class="pipeline-step highlight-step" data-step="6">
+          <div class="step-icon">🔁</div>
+          <div class="step-label">Repeat</div>
+          <div class="step-desc">Retainers & long-term contracts</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section section-dark">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-tag">Services</div>
+        <h2 class="section-title">What I <span class="gradient-text">Deliver</span></h2>
+        <p class="section-sub">Premium creative production at agency quality, with a founder's speed.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card fade-in delay-1">
+          <div class="service-preview service-preview-2d">
+            <div class="preview-anim anim-2d">
+              <div class="anim-circle c1"></div>
+              <div class="anim-circle c2"></div>
+              <div class="anim-circle c3"></div>
+            </div>
+          </div>
+          <div class="service-body">
+            <h3>2D Animation</h3>
+            <p>Explainer videos, character animation, and motion graphics that convert viewers into buyers.</p>
+            <ul class="service-list">
+              <li>Explainer Videos</li>
+              <li>Character Animation</li>
+              <li>Motion Graphics</li>
+            </ul>
+            <div class="service-price">$1,000 – $3,000</div>
+          </div>
+        </div>
+        <div class="service-card fade-in delay-2">
+          <div class="service-preview service-preview-3d">
+            <div class="preview-anim anim-3d">
+              <div class="cube">
+                <div class="face front"></div>
+                <div class="face back"></div>
+                <div class="face left"></div>
+                <div class="face right"></div>
+                <div class="face top"></div>
+                <div class="face bottom"></div>
+              </div>
+            </div>
+          </div>
+          <div class="service-body">
+            <h3>3D Animation</h3>
+            <p>Cinematic product renders, architectural visualization, and branded 3D content.</p>
+            <ul class="service-list">
+              <li>Product Renders</li>
+              <li>Architectural Viz</li>
+              <li>Cinematic 3D</li>
+            </ul>
+            <div class="service-price">$2,000 – $5,000</div>
+          </div>
+        </div>
+        <div class="service-card fade-in delay-3">
+          <div class="service-preview service-preview-web">
+            <div class="preview-anim anim-web">
+              <div class="web-bar"></div>
+              <div class="web-bar b2"></div>
+              <div class="web-bar b3"></div>
+              <div class="web-dots">
+                <div class="wdot"></div><div class="wdot"></div><div class="wdot"></div>
+              </div>
+            </div>
+          </div>
+          <div class="service-body">
+            <h3>Web Design & Development</h3>
+            <p>High-performance websites and web apps built to look stunning and convert at scale.</p>
+            <ul class="service-list">
+              <li>Landing Pages</li>
+              <li>SaaS Interfaces</li>
+              <li>Custom Web Apps</li>
+            </ul>
+            <div class="service-price">$1,500 – $5,000</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVENUE MODEL -->
+  <section id="revenue" class="section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-tag">Revenue Model</div>
+        <h2 class="section-title">How the <span class="gradient-text">Money Works</span></h2>
+      </div>
+      <div class="revenue-grid">
+        <div class="revenue-card fade-in delay-1">
+          <div class="revenue-icon">💰</div>
+          <h3>Project-Based Revenue</h3>
+          <div class="revenue-range">$1K – $5K <span>per project</span></div>
+          <p>Each engagement is scoped, priced, and delivered through a repeatable system — no guesswork.</p>
+        </div>
+        <div class="revenue-card fade-in delay-2">
+          <div class="revenue-icon">👥</div>
+          <h3>Team-Scaled Capacity</h3>
+          <div class="revenue-range">Unlimited <span>throughput</span></div>
+          <p>A managed team structure means delivery capacity grows without bottlenecking on my time.</p>
+        </div>
+        <div class="revenue-card fade-in delay-3">
+          <div class="revenue-icon">🔁</div>
+          <h3>Repeat & Retainer</h3>
+          <div class="revenue-range">Long-term <span>contracts</span></div>
+          <p>Clients return month after month. Repeat business and retainers create predictable revenue.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRACTION -->
+  <section id="traction" class="section section-dark">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-tag">Traction</div>
+        <h2 class="section-title">$0 → <span class="gradient-text">$15K/mo</span> in 6 Months</h2>
+        <p class="section-sub">Real growth, documented through a system — not luck.</p>
+      </div>
+      <div class="chart-wrap fade-in delay-1">
+        <div class="chart-labels">
+          <span>$15K</span>
+          <span>$10K</span>
+          <span>$5K</span>
+          <span>$0</span>
+        </div>
+        <div class="chart-area">
+          <svg id="growthChart" viewBox="0 0 700 220" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="chartGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.4"/>
+                <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <path id="chartFill" d="" fill="url(#chartGrad)"/>
+            <path id="chartLine" d="" fill="none" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round"/>
+            <defs>
+              <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#6d28d9"/>
+                <stop offset="100%" stop-color="#a855f7"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <div class="chart-months">
+            <span>Month 1</span><span>Month 2</span><span>Month 3</span>
+            <span>Month 4</span><span>Month 5</span><span>Month 6</span>
+          </div>
+        </div>
+      </div>
+      <div class="traction-metrics fade-in delay-2">
+        <div class="t-metric">
+          <span class="t-num" data-target="6">0</span>
+          <span class="t-label">Months</span>
+        </div>
+        <div class="t-metric">
+          <span class="t-prefix">$</span><span class="t-num" data-target="15">0</span><span class="t-suffix">K</span>
+          <span class="t-label">Peak Monthly Revenue</span>
+        </div>
+        <div class="t-metric">
+          <span class="t-num" data-target="0">0</span>
+          <span class="t-label">Starting Capital</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY ME -->
+  <section id="whyme" class="section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-tag">Why Me</div>
+        <h2 class="section-title">The <span class="gradient-text">Unfair Advantage</span></h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card fade-in delay-1">
+          <div class="why-num">01</div>
+          <h3>Sales + Production in One</h3>
+          <p>Most creatives can't sell. Most salespeople can't deliver. I built a system that does both — eliminating the gap that kills most agencies.</p>
+        </div>
+        <div class="why-card fade-in delay-2">
+          <div class="why-num">02</div>
+          <h3>System-Driven Approach</h3>
+          <p>Every client interaction, proposal, and delivery follows a documented system. Consistency at scale, not chaos.</p>
+        </div>
+        <div class="why-card fade-in delay-3">
+          <div class="why-num">03</div>
+          <h3>Scalable Structure</h3>
+          <p>This isn't freelance work — it's an agency model. Team, process, and capacity built to grow without my constant involvement.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta" class="section cta-section">
+    <div class="container">
+      <div class="cta-inner fade-in">
+        <div class="cta-glow"></div>
+        <div class="section-tag">Let's Build</div>
+        <h2 class="cta-title">Looking to scale your content<br/>or <span class="gradient-text">build a system?</span></h2>
+        <p class="cta-sub">Whether you're a brand, investor, or partner — let's talk about how this system can work for you.</p>
+        <div class="cta-buttons">
+          <a href="mailto:habibullah1980@gmail.com" class="btn-primary btn-large">Hire Me</a>
+          <a href="https://www.linkedin.com/in/habibullahmughal/" target="_blank" rel="noopener" class="btn-secondary btn-large">Partner With Me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">H<span class="accent">.</span></div>
+        <p class="footer-copy">© 2024 — Scalable Revenue Systems. Built with intent.</p>
+        <div class="footer-links">
+          <a href="mailto:habibullah1980@gmail.com">Email</a>
+          <a href="https://upwork.com/freelancers/habibupworkullahkhan147" target="_blank" rel="noopener">Upwork</a>
+          <a href="https://www.linkedin.com/in/habibullahmughal/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
